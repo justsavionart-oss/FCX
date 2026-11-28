@@ -1,0 +1,10 @@
+{
+  "name": "FCX",
+  "short_name": "FCX",
+  "description": "A video editor that runs in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17181b",
+  "theme_color": "#18191d",
+  "icons": [{ "src": "/black-hole.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
